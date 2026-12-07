@@ -1,0 +1,186 @@
+10th Marks,12th Marks,Entrance Exam Score ,Category,Location,College,Status
+98,97,99,General,Gandhinagar,DAIICT,Admitted
+97,96,98,General,Surat,SVNIT,Admitted
+96,95,97,OBC,Ahmedabad,Nirma,Admitted
+95,94,96,General,Gandhinagar,PDEU,Admitted
+94,93,95,EWS,Ahmedabad,LDCE,Admitted
+93,92,94,OBC,Ahmedabad,VGEC,Admitted
+92,91,93,SC,Nadiad,DDU,Admitted
+91,90,92,ST,Vallabh Vidyanagar,BVM,Admitted
+90,89,91,General,Changa,CHARUSAT,Admitted
+89,88,90,OBC,Vadodara,MSU,Admitted
+88,87,89,General,Rajkot,Marwadi University,Admitted
+87,86,88,EWS,Rajkot,Atmiya University,Admitted
+86,85,87,SC,Ahmedabad,Silver Oak University,Admitted
+85,84,86,OBC,Mehsana,Ganpat University,Admitted
+84,83,85,General,Rajkot,RK University,Admitted
+83,82,84,ST,Gandhinagar,GEC Gandhinagar,Admitted
+82,81,83,OBC,Ahmedabad,Indus University,Admitted
+81,80,82,General,Ahmedabad,LJ University,Admitted
+80,79,81,SC,Vadodara,Parul University,Admitted
+79,78,80,OBC,Surat,SVNIT,Admitted
+78,77,79,General,Ahmedabad,VGEC,Admitted
+77,76,78,EWS,Ahmedabad,LDCE,Admitted
+76,75,77,OBC,Nadiad,DDU,Admitted
+75,74,76,SC,Changa,CHARUSAT,Admitted
+74,73,75,ST,Vadodara,MSU,Admitted
+73,72,74,General,Rajkot,Marwadi University,Admitted
+72,71,73,OBC,Ahmedabad,Silver Oak University,Admitted
+71,70,72,SC,Ahmedabad,Indus University,Admitted
+70,69,71,General,Mehsana,Ganpat University,Admitted
+69,68,70,OBC,Rajkot,RK University,Admitted
+68,67,69,SC,Vadodara,Parul University,Admitted
+67,66,68,ST,Ahmedabad,LJ University,Admitted
+66,65,67,General,Ahmedabad,Silver Oak University,Admitted
+65,64,66,OBC,Rajkot,Atmiya University,Admitted
+64,63,65,SC,Rajkot,Marwadi University,Admitted
+63,62,64,ST,Mehsana,Ganpat University,Admitted
+62,61,63,General,Vadodara,Parul University,Admitted
+61,60,62,OBC,Ahmedabad,LJ University,Admitted
+60,59,61,SC,Rajkot,Silver Oak University,Admitted
+59,58,60,ST,Surat,VNSGU,Admitted
+58,57,59,General,Gandhinagar,GEC Gandhinagar,Admitted
+57,56,58,OBC,Nadiad,DDU,Admitted
+56,55,57,SC,Ahmedabad,Indus University,Admitted
+55,54,56,ST,Rajkot,RK University,Admitted
+54,53,55,General,Mehsana,Ganpat University,Admitted
+53,52,54,OBC,Vadodara,Parul University,Admitted
+52,51,53,SC,Ahmedabad,None,Not Admitted
+51,50,52,ST,Rajkot,None,Not Admitted
+50,49,51,General,Surat,None,Not Admitted
+49,48,50,OBC,Gandhinagar,None,Not Admitted
+48,47,49,SC,Nadiad,None,Not Admitted
+47,46,48,ST,Ahmedabad,None,Not Admitted
+46,45,47,General,Rajkot,None,Not Admitted
+45,44,46,OBC,Mehsana,None,Not Admitted
+44,43,45,SC,Vadodara,None,Not Admitted
+43,42,44,ST,Surat,None,Not Admitted
+42,41,43,General,Gandhinagar,None,Not Admitted
+41,40,42,OBC,Nadiad,None,Not Admitted
+40,39,41,SC,Ahmedabad,None,Not Admitted
+39,38,40,ST,Rajkot,None,Not Admitted
+95,92,94,General,Gandhinagar,PDEU,Admitted
+94,91,93,OBC,Ahmedabad,Nirma,Admitted
+93,90,92,SC,Surat,SVNIT,Admitted
+92,89,91,General,Gandhinagar,DAIICT,Admitted
+91,88,90,OBC,Nadiad,DDU,Admitted
+90,87,89,General,Vallabh Vidyanagar,BVM,Admitted
+89,86,88,EWS,Changa,CHARUSAT,Admitted
+88,85,87,SC,Vadodara,MSU,Admitted
+87,84,86,ST,Ahmedabad,VGEC,Admitted
+86,83,85,General,Ahmedabad,LDCE,Admitted
+85,82,84,OBC,Rajkot,Marwadi University,Admitted
+84,81,83,SC,Rajkot,Atmiya University,Admitted
+83,80,82,General,Ahmedabad,Silver Oak University,Admitted
+82,79,81,OBC,Ahmedabad,LJ University,Admitted
+81,78,80,SC,Mehsana,Ganpat University,Admitted
+80,77,79,ST,Rajkot,RK University,Admitted
+79,76,78,General,Vadodara,Parul University,Admitted
+78,75,77,OBC,Ahmedabad,Indus University,Admitted
+77,74,76,SC,Gandhinagar,GEC Gandhinagar,Admitted
+76,73,75,ST,Surat,VNSGU,Admitted
+75,72,74,General,Nadiad,DDU,Admitted
+74,71,73,OBC,Vallabh Vidyanagar,BVM,Admitted
+73,70,72,SC,Ahmedabad,LJ University,Admitted
+72,69,71,ST,Rajkot,Atmiya University,Admitted
+71,68,70,General,Vadodara,Parul University,Admitted
+70,67,69,OBC,Ahmedabad,Silver Oak University,Admitted
+69,66,68,SC,Mehsana,Ganpat University,Admitted
+68,65,67,ST,Rajkot,RK University,Admitted
+67,64,66,General,Surat,VNSGU,Admitted
+66,63,65,OBC,Ahmedabad,Indus University,Admitted
+65,62,64,SC,Gandhinagar,GEC Gandhinagar,Admitted
+64,61,63,ST,Nadiad,DDU,Admitted
+63,60,62,General,Vallabh Vidyanagar,BVM,Admitted
+62,59,61,OBC,Vadodara,Parul University,Admitted
+61,58,60,SC,Ahmedabad,None,Not Admitted
+60,57,59,ST,Rajkot,None,Not Admitted
+59,56,58,General,Mehsana,None,Not Admitted
+58,55,57,OBC,Surat,None,Not Admitted
+57,54,56,SC,Gandhinagar,None,Not Admitted
+56,53,55,ST,Nadiad,None,Not Admitted
+55,52,54,General,Ahmedabad,None,Not Admitted
+54,51,53,OBC,Rajkot,None,Not Admitted
+53,50,52,SC,Vadodara,None,Not Admitted
+52,49,51,ST,Mehsana,None,Not Admitted
+51,48,50,General,Surat,None,Not Admitted
+50,47,49,OBC,Gandhinagar,None,Not Admitted
+49,46,48,SC,Nadiad,None,Not Admitted
+48,45,47,ST,Ahmedabad,None,Not Admitted
+47,44,46,General,Rajkot,None,Not Admitted
+46,43,45,OBC,Vadodara,None,Not Admitted
+45,42,44,SC,Surat,None,Not Admitted
+44,41,43,ST,Gandhinagar,None,Not Admitted
+43,40,42,General,Nadiad,None,Not Admitted
+42,39,41,OBC,Ahmedabad,None,Not Admitted
+41,38,40,SC,Rajkot,None,Not Admitted
+40,37,39,ST,Vadodara,None,Not Admitted
+39,36,38,General,Surat,None,Not Admitted
+38,35,37,OBC,Gandhinagar,None,Not Admitted
+37,34,36,SC,Nadiad,None,Not Admitted
+36,33,35,ST,Ahmedabad,None,Not Admitted
+35,32,34,General,Rajkot,None,Not Admitted
+34,31,33,OBC,Vadodara,None,Not Admitted
+33,30,32,SC,Surat,None,Not Admitted
+32,29,31,ST,Gandhinagar,None,Not Admitted
+31,28,30,General,Nadiad,None,Not Admitted
+30,27,29,OBC,Ahmedabad,None,Not Admitted
+29,26,28,SC,Rajkot,None,Not Admitted
+28,25,27,ST,Vadodara,None,Not Admitted
+27,24,26,General,Surat,None,Not Admitted
+26,23,25,OBC,Gandhinagar,None,Not Admitted
+25,22,24,SC,Nadiad,None,Not Admitted
+24,21,23,ST,Ahmedabad,None,Not Admitted
+23,20,22,General,Rajkot,None,Not Admitted
+22,19,21,OBC,Vadodara,None,Not Admitted
+21,18,20,SC,Surat,None,Not Admitted
+20,17,19,ST,Gandhinagar,None,Not Admitted
+98,96,97,General,Gandhinagar,PDEU,Admitted
+97,95,96,EWS,Ahmedabad,Nirma,Admitted
+96,94,95,OBC,Surat,SVNIT,Admitted
+95,93,94,General,Gandhinagar,DAIICT,Admitted
+94,92,93,SC,Ahmedabad,VGEC,Admitted
+93,91,92,ST,Ahmedabad,LDCE,Admitted
+92,90,91,General,Nadiad,DDU,Admitted
+91,89,90,OBC,Vallabh Vidyanagar,BVM,Admitted
+90,88,89,SC,Changa,CHARUSAT,Admitted
+89,87,88,General,Vadodara,MSU,Admitted
+88,86,87,OBC,Rajkot,Marwadi University,Admitted
+87,85,86,SC,Rajkot,Atmiya University,Admitted
+86,84,85,General,Ahmedabad,Silver Oak University,Admitted
+85,83,84,OBC,Ahmedabad,LJ University,Admitted
+84,82,83,ST,Mehsana,Ganpat University,Admitted
+83,81,82,General,Rajkot,RK University,Admitted
+82,80,81,OBC,Gandhinagar,GEC Gandhinagar,Admitted
+81,79,80,SC,Ahmedabad,Indus University,Admitted
+80,78,79,General,Vadodara,Parul University,Admitted
+79,77,78,OBC,Surat,VNSGU,Admitted
+78,76,77,SC,Nadiad,DDU,Admitted
+77,75,76,ST,Vallabh Vidyanagar,BVM,Admitted
+76,74,75,General,Ahmedabad,LJ University,Admitted
+75,73,74,OBC,Rajkot,Marwadi University,Admitted
+74,72,73,SC,Vadodara,MSU,Admitted
+73,71,72,ST,Ahmedabad,Silver Oak University,Admitted
+72,70,71,General,Mehsana,Ganpat University,Admitted
+71,69,70,OBC,Rajkot,RK University,Admitted
+70,68,69,SC,Surat,VNSGU,Admitted
+69,67,68,General,Gandhinagar,GEC Gandhinagar,Admitted
+68,66,67,OBC,Nadiad,DDU,Admitted
+67,65,66,SC,Ahmedabad,Indus University,Admitted
+66,64,65,ST,Rajkot,Atmiya University,Admitted
+65,63,64,General,Vadodara,Parul University,Admitted
+64,62,63,OBC,Ahmedabad,None,Not Admitted
+63,61,62,SC,Rajkot,None,Not Admitted
+62,60,61,ST,Surat,None,Not Admitted
+61,59,60,General,Gandhinagar,None,Not Admitted
+60,58,59,OBC,Nadiad,None,Not Admitted
+59,57,58,SC,Ahmedabad,None,Not Admitted
+58,56,57,ST,Rajkot,None,Not Admitted
+57,55,56,General,Vadodara,None,Not Admitted
+56,54,55,OBC,Surat,None,Not Admitted
+55,53,54,SC,Gandhinagar,None,Not Admitted
+54,52,53,ST,Nadiad,None,Not Admitted
+53,51,52,General,Ahmedabad,None,Not Admitted
+52,50,51,OBC,Rajkot,None,Not Admitted
+51,49,50,SC,Vadodara,None,Not Admitted
+50,48,49,ST,Surat,None,Not Admitted
